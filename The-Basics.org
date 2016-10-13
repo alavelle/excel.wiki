@@ -1,6 +1,12 @@
 ** The Building Blocks of Excel
 
-Excel is an application that allows for the manipulation of data in a tabular form. By tabular form we mean a way of structuring data in a table which is made up of cells that are arranged in rows and columns. Excel refers to rows with letters and columns with numbers (see Figure 1). We can therefore refer to a specific cell based on its row and column reference, for example =B2=.
+Excel is an application that allows for the manipulation of data that is structured in a tabular form. The tabular form's most basic element is a cell. A cell can be thought of as a storage location, that is a place to keep data, and a place that can be referenced. For convenience, cells are grouped by rows and columns, which allows for an individual cell or group of cells to be referenced, as we shall later.
+
+A cell can contain 2 different data types: numerical and string data. Numerical data can be displayed for convenience in a number of formats such as currencies, percentages, or rounded to a specified decimal place. However the underlying data is unaltered and is stored as a decimal. A cell which is displayed as =50%= is therefore actually stored as =0.5=, and likewise a cell that displays =£4.50= is in fact stored as =4.5=. (1) String data is a combination and alphabetic and numerical characters, '10 Downing Street' for example.
+
+Cells can be further subdivided into containing inputed or calculated data. Inputed data is, as stated, either in a numerical or string form and is typically imported from another data source or manually typed out. Inputing data into cells in Excel is useful in so far as it allows for the structuring of data and indeed an Excel file can contain a number of sheets to further structure inputed data. However the true power in Excel lies in its ability to produce cells with calculated data. Each cell can contain a formula
+
+To allow for referencing cells are grouped by rows and columns Excel refers to rows with letters and columns with numbers (see Figure 1). We can therefore refer to a specific cell based on its row and column reference, for example =B2=.
 
 | | A | B | C
 |---+---+---|
@@ -8,10 +14,6 @@ Excel is an application that allows for the manipulation of data in a tabular fo
 | 2 | /A2/ | /B2/ | /C2/ |
 | 3 | /A3/ | /B3/ | /C3/ |
 /Figure 1/
-
-A cell can contain 2 different data types: numerical and string data. Numerical data can be displayed for convenience in a number of formats such as currencies, percentages, or rounded to a specified decimal place. However the underlying data is unaltered and is stored as a decimal. A cell which is displayed as =50%= is therefore actually stored as =0.5=, and likewise a cell that displays =£4.50= is in fact stored as =4.5=. (1) String data is a combination and alphabetic and numerical characters, '10 Downing Street' for example.
-
-
 
 *** Notes
 (1) Even dates are stored as decimals in Excel with a given date and time stored as the sum of number of days since January 1st 1900 and the time as a decimal fraction. For example, 12:00 on January 3rd 1900 is stored as =3.5=. Interestingly the count of the number of days since 1st January 1900 is purposefully inaccurate as it includes February 29th 1900 which never existed. The reason it is purposeful is that when it was first released in 1985 Lotus 1-2-3 was the dominant spreadsheet application and it calculated dates inaccurately in the same way and so to ensure cross-compatibility the date bug was purposefully written into the code and remains to this day.
