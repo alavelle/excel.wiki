@@ -1,0 +1,13 @@
+* The Building Blocks of Excel
+
+Excel is an application that allows for the manipulation of data in a tabular form. By tabular form we mean a way of structuring data in a table which is made up of cells that are arranged in rows and columns. Excel refers to rows with letters and columns with numbers (see Figure 1). We can therefore refer to a specific cell based on its row and column reference, for example =B2=.
+
+| | A | B | C
+|---+---+---|
+| 1 | /A1/  | /B1/ | /C1/ |
+| 2 | /A2/ | /B2/ | /C2/ |
+| 3 | /A3/ | /B3/ | /C3/ |
+/Figure 1/
+
+
+These tables of data consist of a virtually unlimited number of rows and columns that comprise of cells and are collectively known as a spreadsheet. The advantage of the tabular form is that 
