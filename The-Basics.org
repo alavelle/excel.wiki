@@ -15,7 +15,7 @@ To allow for referencing cells are grouped by rows and columns Excel refers to r
 | 3 | /A3/ | /B3/ | /C3/ |
 /Figure 1/
 
-Any cell in Excel can refer to any other cell except for itself(3). The most basic formula in Excel occurs when one cell references another cell, e.g. cell =A1= referencing cell =A2= with the formula =\=A2= When referencing cells Excel allows for two types of referencing: relative and absolute. A relative reference is a reference 
+Any cell in Excel can refer to any other cell except for itself(3). The most basic formula in Excel occurs when one cell references another cell, e.g. cell =A1= referencing cell =A2= with the formula ==A2= When referencing cells Excel allows for two types of referencing: relative and absolute. A relative reference is a reference 
 
 *** Notes
 (1) Importantly, a cell's value relies solely on the calculations contained within the cell, that is to say a calculation in cell =A= cannot directly affect cell =B= (although in practise, as we shall see, one cell's calculation often references the value of another cell).
