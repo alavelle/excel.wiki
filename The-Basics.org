@@ -15,7 +15,7 @@ To allow for referencing cells are grouped by rows and columns Excel refers to r
 | 3 | /A3/ | /B3/ | /C3/ |
 /Figure 1/
 
-While Excel can simply be used for storing data in a structured fashion, the true power of a spreadsheet lies in its ability to perform calculations. Calculations occur within an individual cell through a formula. An Excel formula always begins with an equals sign. The most basic formula would use one of the basic mathematical operators (add =+=, subtract =-=, multiply =*=, divide =/=). For example, ==5+5= would return 10. (4)
+While Excel can simply be used for storing data in a structured fashion, the true power of a spreadsheet lies in its ability to perform calculations. Calculations occur within an individual cell through a formula. An Excel formula always begins with an equals sign. The most basic formula would use one of the basic mathematical operators (add =+=, subtract =-=, multiply =*=, divide =/=). For example, =\=5+5= would return 10. (4)
 
 
 Any cell in Excel can refer to any other cell except for itself(3). The most basic formula in Excel occurs when one cell references another cell, e.g. cell =A1= referencing cell =A2= with the formula ='=A2'= . When referencing cells Excel allows for two types of referencing: absolute and relative. An absolute reference
