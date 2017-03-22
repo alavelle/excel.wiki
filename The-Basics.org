@@ -19,7 +19,11 @@ While Excel can simply be used for storing data in a structured fashion, the tru
 
 *** Operators
 
-Operators are symbols that are used to perform basic operations on numerical or string data. The numerical operators are basic mathematical ones: add =+=, subtract =-=, multiply =*=, divide =/=, percentage =%=, and exponent =^= (e.g. =2^2= returns =4=). Excel follows the usual mathematical order of operations when evaluating the formula. A simple formula using numerical operators could therefore be =(5+5)*(10-5)= which would return =100=. (4) Numerical operators require numerical data to evaluate properly; the formula ="Ten"+"Ten" for example, returns a Value error (displayed as =#VALUE!=). Excel will, however, convert string data that are numbers, e.g. ='10'=, to its numerical equivalent, =10=, so the formula ='10'+'10'= returns =20=, as opposed to a Value error.
+Operators are symbols that are used to perform basic operations on numerical or string data. The numerical operators are basic mathematical ones: add =+=, subtract =-=, multiply =*=, divide =/=, percentage =%=, and exponent =^= (e.g. =2^2= returns =4=). Excel follows the usual mathematical order of operations when evaluating the formula. A simple formula using numerical operators could therefore be =(5+5)*(10-5)= which would return =100=. (4) 
+
+Numerical operators require numerical data to evaluate properly; the formula ="Ten"+"Ten" for example, returns a Value error (displayed as =#VALUE!=). Excel will, however, convert string data that are numbers, e.g. ='10'=, to its numerical equivalent, =10=, so the formula ='10'+'10'= returns =20=, as opposed to a Value error.
+
+There is only one string operator, the =&= which concatanetes string data together. For example, the formula ='south'&'hampton'= would return ='southampton'.
 
 While 
 
