@@ -23,9 +23,7 @@ Operators are symbols that are used to perform basic operations on numerical or 
 
 Numerical operators require numerical data to evaluate properly; the formula ="Ten"+"Ten" for example, returns a Value error (displayed as =#VALUE!=). Excel will, however, convert string data that are numbers, e.g. ='10'=, to its numerical equivalent, =10=, so the formula ='10'+'10'= returns =20=, as opposed to a Value error.
 
-There is only one string operator, the =&= which concatanetes string data together. For example, the formula ='south'&'hampton'= would return ='southampton'.
-
-While 
+There is only one string operator, the =&= which concatanetes string data together. For example, the formula ='south'&'hampton'= would return ='southampton'. Unlike numerical operators, string operators can also take numerical operators, so the formula ='Blink'&182 is valid, and will return ='Blink182'=.
 
 Any cell in Excel can refer to any other cell except for itself(3). The most basic formula in Excel occurs when one cell references another cell, e.g. cell =A1= referencing cell =A2= with the formula '=A2='. When referencing cells Excel allows for two types of referencing: absolute and relative. An absolute reference
 
