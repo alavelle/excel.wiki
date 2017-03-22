@@ -23,7 +23,7 @@ Operators are symbols that are used to perform basic operations on numerical or 
 
 While 
 
-Any cell in Excel can refer to any other cell except for itself(3). The most basic formula in Excel occurs when one cell references another cell, e.g. cell =A1= referencing cell =A2= with the formula ='=A2'= . When referencing cells Excel allows for two types of referencing: absolute and relative. An absolute reference
+Any cell in Excel can refer to any other cell except for itself(3). The most basic formula in Excel occurs when one cell references another cell, e.g. cell =A1= referencing cell =A2= with the formula '=A2='. When referencing cells Excel allows for two types of referencing: absolute and relative. An absolute reference
 
 
 
