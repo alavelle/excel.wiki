@@ -15,7 +15,9 @@ To allow for referencing cells are grouped by rows and columns Excel refers to r
 | 3 | /A3/ | /B3/ | /C3/ |
 /Figure 1/
 
-While Excel can simply be used for storing data in a structured fashion, the true power of a spreadsheet lies in its ability to perform calculations. Calculations occur within an individual cell through a formula. An Excel formula always begins with an equals sign which signals to excel to interpret everything after the equals sign as a formula. Formulas contain a combination of operators and functions which can be combined to create complex calculations as we shall see below.
+** Formulas
+
+While Excel can simply be used for storing data in a structured fashion, the true power of a spreadsheet lies in its ability to perform calculations. Calculations occur within an individual cell through a formula. An Excel formula always begins with an equals sign which signals to excel to interpret everything after the equals sign as a formula. Formulas are made up of a combination of operators and functions.
 
 *** Operators
 
@@ -24,6 +26,12 @@ Operators are symbols that are used to perform basic operations on numerical or 
 Numerical operators require numerical data to evaluate properly; the formula ="Ten"+"Ten" for example, returns a Value error (displayed as =#VALUE!=). Excel will, however, convert string data that are numbers, e.g. ='10'=, to its numerical equivalent, =10=, so the formula ='10'+'10'= returns =20=, as opposed to a Value error.
 
 There is only one string operator, the =&= which concatanetes string data together. For example, the formula ='south'&'hampton'= would return ='southampton'. Unlike numerical operators, string operators can also take numerical operators, so the formula ='Blink'&182 is valid, and will return ='Blink182'=.
+
+*** Functions
+
+Functions are a means of abstraction. Abstraction is the reduction of complexity of a task by establishing a level at which a person interacts with a system. Functions are used therefore to reduce the complexity of common tasks and to enable a user to perform more complex tasks. Functions take a series of input parameters and returns an output. The simplest function is the `SUM()` function. The =SUM()= function takes as its input a series of numbers, e.g. 1,2,3. It outputs the sum of the input, in this case 6. We already know how to do this using operators (=1+2+3=) but the =SUM()= function simplifies things and we can instead write =SUM(1,2,3)= which will have the same output of =6=. This example 
+
+** Cell Referencing
 
 Any cell in Excel can refer to any other cell except for itself(3). The most basic formula in Excel occurs when one cell references another cell, e.g. cell =A1= referencing cell =A2= with the formula '=A2='. When referencing cells Excel allows for two types of referencing: absolute and relative. An absolute reference
 
